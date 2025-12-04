@@ -73,3 +73,204 @@ a {
 a:hover {
   color: var(--color-secondary);
 }
+
+/* Gradient Backgrounds */
+.bg-gradient-sidebar {
+  background: linear-gradient(135deg, var(--color-darkblue) 0%, rgba(0, 48, 73, 0.9) 100%);
+}
+
+.bg-gradient-dark-blue {
+  background: linear-gradient(135deg, var(--color-darkblue) 0%, var(--color-darkblue) 100%);
+}
+
+.bg-gradient-dark-blue-light {
+  background: linear-gradient(135deg, var(--color-darkblue) 0%, rgba(0, 48, 73, 0.9) 100%);
+}
+
+.bg-gradient-red-blue {
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-darkblue) 100%);
+}
+
+.bg-gradient-red-accent {
+  background: linear-gradient(to right, var(--color-secondary), var(--color-primary));
+}
+
+.bg-gradient-red-line {
+  background: linear-gradient(to right, var(--color-secondary), var(--color-primary));
+}
+
+.bg-gradient-blue-accent {
+  background: linear-gradient(to right, var(--color-blue), var(--color-darkblue));
+}
+
+.bg-gradient-navbar {
+  background: linear-gradient(to right, var(--color-darkblue), rgba(0, 48, 73, 0.95));
+}
+
+.bg-gradient-card {
+  background: linear-gradient(135deg, rgba(0, 48, 73, 0.5), rgba(0, 48, 73, 0.2));
+}
+
+.bg-gradient-card-container {
+  background: linear-gradient(135deg, rgba(0, 48, 73, 0.5), rgba(0, 48, 73, 0.2));
+  border: 1px solid rgba(120, 0, 0, 0.2);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+  border-radius: 1rem;
+}
+
+.bg-gradient-footer {
+  background: linear-gradient(to right, rgba(0, 48, 73, 0.8), rgba(0, 48, 73, 0.6));
+}
+
+.bg-gradient-hover {
+  background: linear-gradient(to right, rgba(120, 0, 0, 0.4), rgba(193, 18, 31, 0.2), transparent);
+}
+
+.bg-gradient-hover-blue {
+  background: linear-gradient(to right, rgba(0, 119, 182, 0.4), rgba(0, 48, 73, 0.2), transparent);
+}
+
+/* Radial Gradients */
+.bg-radial-red {
+  background: radial-gradient(circle at 30% 20%, rgba(120, 0, 0, 0.1), transparent 50%);
+}
+
+.bg-radial-blue {
+  background: radial-gradient(circle at 70% 80%, rgba(0, 119, 182, 0.1), transparent 50%);
+}
+
+.bg-radial-pattern {
+  background: radial-gradient(circle at 20% 80%, rgba(120, 0, 0, 0.15) 0%, transparent 50%), 
+              radial-gradient(circle at 80% 20%, rgba(0, 119, 182, 0.1) 0%, transparent 50%);
+}
+
+/* Grid Patterns */
+.bg-grid-pattern {
+  background-image: linear-gradient(to right, rgba(120, 0, 0, 0.05) 1px, transparent 1px),
+                    linear-gradient(to bottom, rgba(120, 0, 0, 0.05) 1px, transparent 1px);
+  background-size: 50px 50px;
+}
+
+/* Text Gradients */
+.text-gradient-white {
+  background: linear-gradient(to right, #ffffff, rgba(255, 255, 255, 0.8));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.text-gradient-cream {
+  background: linear-gradient(to right, var(--color-accent), rgba(253, 240, 213, 0.8));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.text-gradient-red {
+  background: linear-gradient(to right, var(--color-secondary), var(--color-primary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.text-gradient-blue {
+  background: linear-gradient(to right, var(--color-blue), var(--color-darkblue));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Border Gradients */
+.border-gradient-red {
+  border-image: linear-gradient(to right, var(--color-secondary), var(--color-primary)) 1;
+}
+
+.border-gradient-blue {
+  border-image: linear-gradient(to right, var(--color-blue), var(--color-darkblue)) 1;
+}
+
+/* Shadow with color */
+.shadow-red-glow {
+  box-shadow: 0 4px 15px rgba(120, 0, 0, 0.2);
+}
+
+.shadow-blue-glow {
+  box-shadow: 0 4px 15px rgba(0, 119, 182, 0.2);
+}
+
+.shadow-dark {
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* Special Effects */
+.backdrop-blur-light {
+  backdrop-filter: blur(10px);
+}
+
+.backdrop-blur-medium {
+  backdrop-filter: blur(8px);
+}
+
+.backdrop-blur-soft {
+  backdrop-filter: blur(4px);
+}
+
+/* Content Overlay */
+.bg-content-overlay {
+  background: linear-gradient(to bottom, transparent 0%, rgba(0, 48, 73, 0.2) 50%, rgba(0, 48, 73, 0.3) 100%);
+}
+
+/* Separator Lines */
+.separator-red {
+  height: 1px;
+  background: linear-gradient(to right, transparent, rgba(120, 0, 0, 0.3), transparent);
+}
+
+.separator-blue {
+  height: 1px;
+  background: linear-gradient(to right, transparent, rgba(0, 119, 182, 0.3), transparent);
+}
+
+/* Accent Lines */
+.accent-line-red {
+  height: 2px;
+  background: linear-gradient(to right, var(--color-secondary), var(--color-primary));
+  border-radius: 1px;
+}
+
+.accent-line-blue {
+  height: 2px;
+  background: linear-gradient(to right, var(--color-blue), var(--color-darkblue));
+  border-radius: 1px;
+}
+
+/* Button Gradients */
+.btn-gradient-red {
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+}
+
+.btn-gradient-red:hover {
+  background: linear-gradient(135deg, var(--color-secondary) 0%, var(--color-primary) 100%);
+}
+
+.btn-gradient-blue {
+  background: linear-gradient(135deg, var(--color-darkblue) 0%, var(--color-blue) 100%);
+}
+
+.btn-gradient-blue:hover {
+  background: linear-gradient(135deg, var(--color-blue) 0%, var(--color-darkblue) 100%);
+}
+
+/* Glass Effect */
+.glass-effect {
+  background: rgba(0, 48, 73, 0.7);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(120, 0, 0, 0.2);
+}
+
+.glass-effect-light {
+  background: rgba(0, 48, 73, 0.5);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(120, 0, 0, 0.1);
+}
