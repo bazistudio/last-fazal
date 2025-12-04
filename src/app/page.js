@@ -1,5 +1,5 @@
-import Cards from "./components/cards";
-import DashboardChart from "./components/charts";
+import Cards from "./components/Cards";
+import DashboardChart from "./components/Charts";
 
 export default function Page() {
   return (
