@@ -1,0 +1,75 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+/* Custom colors from client */
+:root {
+  --color-primary: #780000;
+  --color-secondary: #c1121f;
+  --color-accent: #fdf0d5;
+  --color-darkblue: #003049;
+  --color-blue: #0077b6;
+  --color-background: #f9f9f9; /* Light white background */
+  --color-foreground: #003049; /* Text color */
+}
+
+.dark {
+  --color-primary: #c1121f;
+  --color-secondary: #780000;
+  --color-accent: #003049;
+  --color-darkblue: #fdf0d5;
+  --color-blue: #0077b6;
+  --color-background: #121212; /* Dark background */
+  --color-foreground: #fdf0d5; /* Light text in dark mode */
+}
+
+/* Fonts */
+html {
+  font-family: 'Inter', sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Body styles */
+body {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+}
+
+/* Example card */
+.card {
+  border-radius: 0.625rem; /* Tailwind rounded-lg ~10px */
+  padding: 1rem; /* Tailwind p-4 */
+  background-color: var(--color-primary);
+  color: var(--color-accent);
+}
+
+/* Sidebar */
+.sidebar {
+  width: 16rem; /* Tailwind w-64 */
+  min-height: 100vh;
+  background-color: var(--color-darkblue);
+  color: var(--color-accent);
+}
+
+/* Navbar */
+.navbar {
+  width: 100%;
+  padding: 1rem;
+  background-color: var(--color-primary);
+  color: var(--color-accent);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Links */
+a {
+  color: var(--color-blue);
+  transition: color 0.2s ease-in-out;
+}
+
+a:hover {
+  color: var(--color-secondary);
+}
